@@ -1,0 +1,7 @@
+comparison,data,treatment,against,difference,low,high,p_wilcoxon,lean_difference,lean_low,lean_high
+A-C,sheep2,two_breeds,none,23.7,18.7,28.3,4.24e-12,64.7,54.7,74.7
+A-C,sheep2,five_breeds,two_breeds,-5,-8.67,-1.33,0.00902,-6,-13.3,1.35
+A-C,sheep2,one_breed,two_breeds,-5,-8.67,-1.33,0.00902,4.67,-2.67,12
+A-B,sheep2,two_breeds,none,25.7,21,30,1.83e-14,64.7,55.3,74
+A-B,sheep2,five_breeds,two_breeds,-1.33,-5.33,2.33,0.48,-1.33,-8.67,6
+A-B,sheep2,one_breed,two_breeds,-2,-5.33,1,0.221,5.33,-0.667,12

@@ -1,0 +1,3 @@
+data,treatment,error,bias,coverage
+sheep2,none,0.1100,-0.0062,92.4444
+sheep2,two_breeds,0.1452,0.1125,85.7778

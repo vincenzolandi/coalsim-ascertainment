@@ -1,0 +1,16 @@
+# HTCondor job. Submit from the main folder of the repository, on a file system shared with the nodes: condor_submit condor/5_analyse_sheep2.sub
+# Set PYTHON to an interpreter with the packages of requirements.txt, and add accounting_group if your site needs it.
+PYTHON = /path/to/python
+universe = vanilla
+executable = $(PYTHON)
+arguments = -u scripts/3_analyse.py --design sheep2 --batch $(Process) --threads 4
+initialdir = $ENV(PWD)
+getenv = true
+should_transfer_files = NO
+request_cpus = 4
+request_memory = 8 GB
+request_disk = 2 GB
+log = log/5_analyse_sheep2_$(Cluster).log
+output = log/5_analyse_sheep2_$(Cluster).$(Process).out
+error = log/5_analyse_sheep2_$(Cluster).$(Process).err
+queue 150

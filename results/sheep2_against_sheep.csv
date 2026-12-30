@@ -1,0 +1,5 @@
+comparison,treatment,sheep2_minus_sheep,low,high,p_wilcoxon
+A-C,none,-9.33,-14,-4.67,0.000139
+A-C,two_breeds,-0.667,-3.67,2.33,0.655
+A-B,none,-8.67,-12.3,-4.67,2.47e-05
+A-B,two_breeds,0.333,-2.33,3.33,0.819

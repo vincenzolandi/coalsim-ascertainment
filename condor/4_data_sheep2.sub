@@ -1,0 +1,16 @@
+# HTCondor job. Submit from the main folder of the repository, on a file system shared with the nodes: condor_submit condor/4_data_sheep2.sub
+# Set PYTHON to an interpreter with the packages of requirements.txt, and add accounting_group if your site needs it.
+PYTHON = /path/to/python
+universe = vanilla
+executable = $(PYTHON)
+arguments = -u scripts/2_make_data.py --design sheep2 --job $(Process)
+initialdir = $ENV(PWD)
+getenv = true
+should_transfer_files = NO
+request_cpus = 1
+request_memory = 4 GB
+request_disk = 2 GB
+log = log/4_data_sheep2_$(Cluster).log
+output = log/4_data_sheep2_$(Cluster).$(Process).out
+error = log/4_data_sheep2_$(Cluster).$(Process).err
+queue 450
