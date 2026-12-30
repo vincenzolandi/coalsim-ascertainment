@@ -1,0 +1,7 @@
+bin/
+run/
+log/*
+!log/.gitkeep
+__pycache__/
+*.pyc
+desktop.ini

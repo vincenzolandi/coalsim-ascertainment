@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: If you use this software, please cite the paper and this repository.
+title: "coalsim-ascertainment: coalescent simulation of SNP array data with matched allele frequencies"
+type: software
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Landi
+    given-names: Vincenzo
+    affiliation: Department of Veterinary Medicine, University of Bari Aldo Moro, Valenzano, Italy
+    orcid: https://orcid.org/0000-0003-1385-8439
+  - family-names: Saleh
+    given-names: Medhat S.
+    affiliation: Department of Animal Production, Faculty of Agriculture, Benha University, Benha, Egypt
+    orcid: https://orcid.org/0000-0002-1868-5779
+  - family-names: Ciani
+    given-names: Elena
+    affiliation: Department of Biosciences, Biotechnologies and Environment, University of Bari Aldo Moro, Bari, Italy
+    orcid: https://orcid.org/0000-0001-5673-0975
+keywords:
+  - ascertainment bias
+  - SNP array
+  - approximate Bayesian computation
+  - coalescent simulation
+  - livestock
